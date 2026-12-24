@@ -19,8 +19,8 @@ permalink: /feed.xml
     href="{{ '/' | absolute_url }}"/>
   <generator uri="https://jekyllrb.com/" version="{{ jekyll.version }}">Jekyll</generator>
   <rights> © {{ 'now' | date: '%Y' }} {{ site.social.name }} </rights>
-  <icon>{{ site.baseurl }}/assets/img/favicons/favicon.svg</icon>
-  <logo>{{ site.baseurl }}/assets/img/favicons/favicon.svg</logo>
+  <icon>{{ site.baseurl }}/assets/img/favicons/936663330_18028851266947242_6077826384070200706_n.jpg</icon>
+  <logo>{{ site.baseurl }}/assets/img/favicons/936663330_18028851266947242_6077826384070200706_n.jpg</logo>
 
 {% for post in site.posts limit: 5 %}
   {% assign post_absolute_url = post.url | absolute_url %}

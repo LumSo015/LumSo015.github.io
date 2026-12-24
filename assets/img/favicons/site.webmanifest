@@ -3,10 +3,10 @@
   "short_name": "Hana",
   "icons": [
     {
-      "src": "/assets/img/favicons/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "/assets/img/favicons/936663330_18028851266947242_6077826384070200706_n.jpg",
+      "sizes": "150x150",
+      "type": "image/jpeg",
+      "purpose": "any"
     }
   ],
   "theme_color": "#d86b73",
