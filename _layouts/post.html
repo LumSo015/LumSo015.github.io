@@ -22,14 +22,14 @@ script_includes:
       <!-- published date -->
       <span>
         {{ site.data.locales[lang].post.posted }}
-        {% include datetime.html date=page.date tooltip=true lang=lang %}
+        {% include datetime.html date=page.date lang=lang %}
       </span>
 
       <!-- lastmod date -->
       {% if page.last_modified_at and page.last_modified_at != page.date %}
         <span>
           {{ site.data.locales[lang].post.updated }}
-          {% include datetime.html date=page.last_modified_at tooltip=true lang=lang %}
+          {% include datetime.html date=page.last_modified_at lang=lang %}
         </span>
       {% endif %}
 
@@ -77,20 +77,17 @@ script_includes:
           </em>
         </span>
 
-        <div>
-          <!-- pageviews -->
-          {% if site.pageviews.provider and site.analytics[site.pageviews.provider].id %}
+        {% if site.pageviews.provider and site.analytics[site.pageviews.provider].id %}
+          <div>
+            <!-- pageviews -->
             <span>
               <em id="pageviews">
                 <i class="fas fa-spinner fa-spin small"></i>
               </em>
               {{ site.data.locales[lang].post.pageview_measure }}
             </span>
-          {% endif %}
-
-          <!-- read time -->
-          {% include read-time.html content=content prompt=true lang=lang %}
-        </div>
+          </div>
+        {% endif %}
       </div>
     </div>
   </header>
