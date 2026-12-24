@@ -247,6 +247,7 @@
 
 <!-- Create heading anchors -->
 
+{% unless page.url == '/about/' %}
 {% assign heading_levels = '2,3,4,5' | split: ',' %}
 {% assign _heading_content = _content %}
 
@@ -282,6 +283,7 @@
 {% endfor %}
 
 {% assign _content = _heading_content %}
+{% endunless %}
 
 <!-- return -->
 {{ _content }}
