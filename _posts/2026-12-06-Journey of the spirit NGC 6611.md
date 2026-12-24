@@ -9,4 +9,4 @@ image:
     40*100(x4) total 160*100 (cm)
   tags: [painting, astrology]
 ---
-<img src="/assets/img/posts/1798092743534.jpg" style="display: block; margin: 0 auto;">
+<img src="/assets/img/posts/1798092743534.jpg" alt="" style="display: block; margin: 0 auto;">

@@ -8,4 +8,4 @@ image:
 
   tags: [painting, astrology]
 ---
-<img src="/assets/img/posts/1798092748571.jpg" style="display: block; margin: 0 auto;">
+<img src="/assets/img/posts/1798092748571.jpg" alt="" style="display: block; margin: 0 auto;">
